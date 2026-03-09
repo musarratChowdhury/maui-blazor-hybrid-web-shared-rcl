@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyApp.Maui/MyApp.Maui.csproj" />
+  <Project Path="MyApp.Shared/MyApp.Shared.csproj" />
+  <Project Path="MyApp.Web/MyApp.Web.csproj" />
+</Solution>
